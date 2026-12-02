@@ -1,4 +1,10 @@
 window.PUBLICITA = [
+   {
+    "soubor": "publicita/Publicita - Nákup půdoochranné technologie.jpg",
+    "nahled": "publicita/Publicita - Nákup půdoochranné technologie.jpg",
+    "popis": "Nákup půdoochranné technologie",
+    "typ": "foto"
+  },
   {
     "soubor": "publicita/Publicita - jímka Kobylníky - PHOTO- e202.jpg",
     "nahled": "publicita/Publicita - jímka Kobylníky - PHOTO- e202.jpg",
