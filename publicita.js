@@ -1,8 +1,14 @@
 window.PUBLICITA = [
    {
+    "soubor": "publicita/Publicita - FVE Statek Novák.jpg",
+    "nahled": "publicita/Publicita - FVE Statek Novák.jpg",
+    "popis": "Publicita - FVE Statek Novák",
+    "typ": "foto"
+  },
+   {
     "soubor": "publicita/Publicita - Nákup půdoochranné technologie.jpg",
     "nahled": "publicita/Publicita - Nákup půdoochranné technologie.jpg",
-    "popis": "Nákup půdoochranné technologie",
+    "popis": "Publicita - Nákup půdoochranné technologie",
     "typ": "foto"
   },
   {
